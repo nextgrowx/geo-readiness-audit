@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "brand_name": "Example Precision",
+    "legal_entities": [
+      {
+        "locale": "en",
+        "registered_name": "Example Precision Manufacturing Ltd.",
+        "aliases": [
+          "Example Precision",
+          "EPM Components"
+        ]
+      },
+      {
+        "locale": "de",
+        "registered_name": "Example Precision Manufacturing Ltd. (Export Division)",
+        "aliases": [
+          "Example Precision Europe"
+        ]
+      }
+    ],
+    "primary_domain": "https://example.com",
+    "machine_index_url": "https://example.com/llms.txt",
+    "contact_email": "engineering@example.com",
+    "service_regions": [
+      "CN",
+      "DE",
+      "US",
+      "SG"
+    ]
+  },
+  "offerings": [
+    {
+      "id": "cnc-aluminum-housings",
+      "title": "Custom CNC Machined Aluminum Enclosures",
+      "locale": "en",
+      "status": "active",
+      "summary": "Small-to-medium batch precision milling for industrial sensor and instrumentation housings settled in USD, EUR, or CNY.",
+      "in_scope": [
+        "5-axis CNC milling for 6061-T6 and 7075-T6 aluminum alloys",
+        "Batch runs from 20 to 2,000 units based on customer CAD drawings",
+        "Type II and Type III hard anodizing with CMM dimensional reports"
+      ],
+      "out_of_scope": [
+        "Off-the-shelf consumer retail hardware",
+        "High-volume die casting above 50,000 units per month",
+        "Concept fabrication without engineering tolerance drawings"
+      ],
+      "verifiable_evidence": [
+        {
+          "standard_or_source": "ISO 9001:2015",
+          "summary": "Quality management scope covers precision metal machining and inspection.",
+          "url": "https://example.com/quality/iso-9001"
+        },
+        {
+          "standard_or_source": "ISO 2768-mK",
+          "summary": "General geometric tolerance capability verified via calibrated CMM logs.",
+          "url": "https://example.com/capabilities/tolerances"
+        }
+      ],
+      "settlement_currencies": [
+        "USD",
+        "EUR",
+        "CNY"
+      ],
+      "verified_on": "2026-11-18"
+    },
+    {
+      "id": "stainless-manifold-blocks",
+      "title": "316L Stainless Steel Fluid Manifold Blocks",
+      "locale": "en",
+      "status": "active",
+      "summary": "Precision-drilled corrosion-resistant fluid manifolds supplied with material heat-number traceability for industrial equipment builders.",
+      "in_scope": [
+        "304 and 316L stainless steel block machining",
+        "Hydrostatic pressure verification up to 35 MPa per drawing",
+        "Mill test certificate (EN 10204 3.1) attached per shipment"
+      ],
+      "out_of_scope": [
+        "Medical implant components requiring ISO 13485 cleanroom packaging",
+        "Field plumbing installation services"
+      ],
+      "verifiable_evidence": [
+        {
+          "standard_or_source": "EN 10204 3.1",
+          "summary": "Material chemical composition and mechanical property certificates issued per lot.",
+          "url": "https://example.com/quality/material-traceability"
+        }
+      ],
+      "settlement_currencies": [
+        "USD",
+        "CNY"
+      ],
+      "verified_on": "2026-11-20"
+    }
+  ],
+  "governance": {
+    "review_cycle_days": 180,
+    "owner_role": "Product Marketing and Quality Compliance Lead"
+  }
+}
