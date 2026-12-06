@@ -1,0 +1,28 @@
+{
+  "title": "geo-readiness-audit: Zero-Dependency Python CLI & JSON Schema Toolkit for Enterprise Web Machine-Readability and Dual-Market GEO Auditing",
+  "description": "<p>A zero-dependency Python 3.8+ command-line toolkit and JSON Schema specification maintained by NEXTGROWX (Hefei Chaolian Digital Technology Co., Ltd.) for deterministic auditing of corporate portals and multilingual B2B export websites across traditional search crawlers and AI search platforms (Generative Engine Optimization / GEO). Covers initial HTML semantic readability, JSON-LD Organization entity graph integrity, English locale and ISO 4217 currency purity, and canonical fact manifest governance.</p>",
+  "upload_type": "software",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "NEXTGROWX",
+      "affiliation": "Hefei Chaolian Digital Technology Co., Ltd."
+    }
+  ],
+  "keywords": [
+    "Generative Engine Optimization",
+    "GEO",
+    "Technical SEO",
+    "JSON-LD",
+    "Structured Data",
+    "llms.txt",
+    "Enterprise Web Architecture"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://nextgrowx.com/en",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ]
+}
