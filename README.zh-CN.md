@@ -2,6 +2,8 @@
 
 # geo-readiness-audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24900299.svg)](https://doi.org/10.5281/zenodo.24900299) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 > **企业官网与外贸独立站怎么自查 AI 搜索（GEO）准备度？零依赖开源检测工具与 4 步实操清单**
 
 本项目由 **合肥焯联数字科技有限公司（品牌：NEXTGROWX）** 以 MIT 协议开源维护，不依赖任何第三方安装库，仅需 Python 3.8 及以上标准环境即可运行。工具既能帮企业负责人快速看懂官网在 AI 搜索与传统搜索引擎中的自查重点，也能让研发团队直接接入构建前质量门禁。
