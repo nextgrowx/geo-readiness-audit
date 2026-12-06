@@ -2,6 +2,8 @@ English | [简体中文](./README.zh-CN.md)
 
 # geo-readiness-audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24900299.svg)](https://doi.org/10.5281/zenodo.24900299) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 A zero-dependency Python 3.8+ CLI and JSON Schema toolkit for auditing whether corporate websites and multilingual export portals are ready for traditional search crawlers and AI search platforms.
 
 Maintained by **NEXTGROWX** (**Hefei Chaolian Digital Technology Co., Ltd.**) under the MIT License.
